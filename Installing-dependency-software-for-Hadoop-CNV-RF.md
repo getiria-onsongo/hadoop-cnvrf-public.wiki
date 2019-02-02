@@ -85,3 +85,22 @@ $ cd bedtools2
 $ make
 $ sudo make install
 ```
+
+### Configuration tips. 
+Hadoop-CNV-RF uses the map-reduce framework and in most hadoop clusters these jobs are run as YARN user. As a result, you will need software and any of the R packages accessible by all users. If you are just testing,
+you can make folders world readable as shown below (assuming all your software is installed in the 
+folder /software). 
+
+```bash
+# Change permissions so directories are accessible by
+# all users including YARN.
+sudo chmod -R 777 /software/R
+sudo chmod -R 777 /software/bwa
+sudo chmod -R 777 /software/samtools
+sudo chmod -R 777 /software/bowtie2
+sudo chmod -R 777 /software/bedtools
+sudo chmod -R 777 /R_libs 
+```
+
+The above is NOT RECOMMENDED  on a production system. Your sys admin should be able to help you set the
+correct permissions. 
