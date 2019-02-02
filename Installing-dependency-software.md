@@ -17,7 +17,8 @@ $ sudo make install
 #### Required R packages
 ```bash
 # NOTE: Later you will need to specify the location of your R packages in a config 
-# file so not the complete path to R_libs. This could be something like /home/user_name/R_libs
+# file so not the complete path to R_libs. This could be something 
+# like /home/user_name/R_libs
 ```
 * [diptest 0.75-6](https://cran.r-project.org/src/contrib/Archive/diptest/diptest_0.75-6.tar.gz)
 ```bash
