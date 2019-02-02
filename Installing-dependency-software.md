@@ -71,7 +71,7 @@ $ sudo make install
 ```bash
 # Install bowtie 2 version 2.2.9 
 $ wget https://sourceforge.net/projects/bowtie-bio/files/bowtie2/2.2.9/bowtie2-2.2.9-source.zip
-$ gunzip bowtie2-2.2.9-source.zip
+$ unzip bowtie2-2.2.9-source.zip
 $ cd bowtie2-2.2.9
 $ make
 $ sudo make install
