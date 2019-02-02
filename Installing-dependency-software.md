@@ -6,6 +6,8 @@ These instructions are for installing dependency software on a Linux machine.
 
 &nbsp;1. [R : version 3.0.0](https://cran.r-project.org/src/base/R-3/R-3.0.0.tar.gz).
 ```bash
+# Install R version 3.0.0 
+
 $ wget https://cran.r-project.org/src/base/R-3/R-3.0.0.tar.gz
 $ tar xvzf R-3.0.0.tar.gz 
 $ cd R-3.0.0
@@ -22,14 +24,23 @@ $ sudo make install
 ```
 &nbsp;&nbsp;&nbsp;1.1. [diptest: version 0.75-6](https://cran.r-project.org/src/contrib/Archive/diptest/diptest_0.75-6.tar.gz)
 ```bash
-# Install package in directory named R_libs
+# Install R package diptest in directory named R_libs
 $ wget https://cran.r-project.org/src/contrib/Archive/diptest/diptest_0.75-6.tar.gz
 $ R CMD INSTALL -l /R_libs diptest_0.75-6.tar.gz
 ```
 &nbsp;&nbsp;&nbsp;1.2.[randomForest: version 4.6-12](https://cran.r-project.org/src/contrib/Archive/randomForest/randomForest_4.6-12.tar.gz)
 ```bash
-# Install package in directory named R_libs
+# Install R package randomForest in directory named R_libs
 $ wget https://cran.r-project.org/src/contrib/Archive/randomForest/randomForest_4.6-12.tar.gz
 $ R CMD INSTALL -l /R_libs randomForest_4.6-12.tar.gz
 ```
 &nbsp;2. [### bwa : version 0.7.12](https://sourceforge.net/projects/bio-bwa/files/bwa-0.7.12.tar.bz2).
+```bash
+# Install bwa version 0.7.12 
+
+$ wget https://sourceforge.net/projects/bio-bwa/files/bwa-0.7.12.tar.bz2
+$ tar -xvf bwa-0.7.12.tar.bz2 
+$ cd bwa-0.7.12
+$ make
+$ sudo cp bwa /bin
+```
