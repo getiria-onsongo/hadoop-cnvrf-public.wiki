@@ -80,7 +80,7 @@ $ sudo make install
 ```bash
 # Install bedtools version 2.26.0 
 $ wget https://github.com/arq5x/bedtools2/releases/download/v2.26.0/bedtools-2.26.0.tar.gz
-$ tar -xvjf bedtools-2.26.0.tar.gz
+$ tar -xvf bedtools-2.26.0.tar.gz
 $ cd bedtools2
 $ make
 $ sudo make install
