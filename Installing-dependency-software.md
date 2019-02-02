@@ -34,6 +34,8 @@ $ R CMD INSTALL -l /R_libs diptest_0.75-6.tar.gz
 $ wget https://cran.r-project.org/src/contrib/Archive/randomForest/randomForest_4.6-12.tar.gz
 $ R CMD INSTALL -l /R_libs randomForest_4.6-12.tar.gz
 ```
+
+
 &nbsp;2. [bwa : version 0.7.12](https://sourceforge.net/projects/bio-bwa/files/bwa-0.7.12.tar.bz2).
 ```bash
 # Install bwa version 0.7.12 
@@ -43,4 +45,15 @@ $ tar -xvjf bwa-0.7.12.tar.bz2
 $ cd bwa-0.7.12
 $ make
 $ sudo cp bwa /bin
+```
+
+&nbsp;3. [samtools : version 1.9](https://sourceforge.net/projects/samtools/files/samtools/1.9/samtools-1.9.tar.bz2).
+```bash
+# Install samtools version 1.9 
+
+$ wget https://sourceforge.net/projects/samtools/files/samtools/1.9/samtools-1.9.tar.bz2
+$ tar -xvjf samtools-1.9.tar.bz2
+$ cd samtools-1.9
+$ make
+$ make install
 ```
