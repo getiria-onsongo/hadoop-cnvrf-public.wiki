@@ -39,7 +39,7 @@ $ R CMD INSTALL -l /R_libs randomForest_4.6-12.tar.gz
 # Install bwa version 0.7.12 
 
 $ wget https://sourceforge.net/projects/bio-bwa/files/bwa-0.7.12.tar.bz2
-$ tar -xvf bwa-0.7.12.tar.bz2 
+$ tar -xvjf bwa-0.7.12.tar.bz2
 $ cd bwa-0.7.12
 $ make
 $ sudo cp bwa /bin
