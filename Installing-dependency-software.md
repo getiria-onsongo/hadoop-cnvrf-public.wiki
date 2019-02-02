@@ -1,7 +1,6 @@
-Instructions for installing dependency software on Hadoop nodes. NOTE: These instructions
-are for hadoop nodes running on Linux OS. 
-### Prerequisites
+Instructions for installing dependency software on Hadoop nodes. 
 
+### Prerequisites
 Hadoop cluster running on Linux OS. 
 
 ### Installation
