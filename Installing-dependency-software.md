@@ -3,7 +3,7 @@
 These instructions are for installing dependency software on a Linux machine. 
 
 ### Installation
-&nbsp;1. Install development linux development packages needed to install other software. 
+&nbsp;1. Install packages needed to install other software. 
 ```bash
 $ sudo yum groupinstall "Development Tools" -y
 $ sudo yum install ncurses-devel zlib-devel bzip2-devel readline-devel -y
