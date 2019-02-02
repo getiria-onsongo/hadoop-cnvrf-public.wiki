@@ -5,4 +5,4 @@ You will need an AWS account. See [AWS](https://aws.amazon.com/premiumsupport/kn
 
 ### Setting IAM user and group. 
 
-It is recommended that you to not use your AWS root for analysis (see [IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html) for details). 
+It is recommended that you do not use your AWS root for analysis (see [IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html) for details). 
