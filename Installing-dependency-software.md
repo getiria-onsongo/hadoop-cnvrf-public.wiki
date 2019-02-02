@@ -14,4 +14,4 @@ $ sudo yum install ncurses-devel zlib-devel readline-devel
 $ make
 $ sudo make install
 ```
-** Required R packages
+#### Required R packages
