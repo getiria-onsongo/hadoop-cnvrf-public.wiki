@@ -57,7 +57,10 @@ $ sudo cp bwa /bin
 $ wget https://sourceforge.net/projects/samtools/files/samtools/1.9/samtools-1.9.tar.bz2
 $ tar -xvjf samtools-1.9.tar.bz2
 $ cd samtools-1.9
-$ ./configure --disable-lzma
-$ make
-$ make install
+# During testing, samtools installation was failing on redhat without disabling lzma. 
+# Try running ./configure and if that fails with "liblzma development files not found" error
+# re-run ./configure with --disable-lzma
+$ sudo ./configure --disable-lzma
+$ sudo make
+$ sudo make install
 ```
