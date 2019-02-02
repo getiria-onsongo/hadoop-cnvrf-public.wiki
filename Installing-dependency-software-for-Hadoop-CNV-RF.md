@@ -75,3 +75,13 @@ $ cd bowtie2-2.2.9
 $ make
 $ sudo make install
 ```
+
+&nbsp;6. [bedtools : version 2.26.0](https://github.com/arq5x/bedtools2/releases/download/v2.26.0/bedtools-2.26.0.tar.gz).
+```bash
+# Install bedtools version 2.26.0 
+$ wget https://github.com/arq5x/bedtools2/releases/download/v2.26.0/bedtools-2.26.0.tar.gz
+$ tar -xvjf bedtools-2.26.0.tar.gz
+$ cd bedtools2
+$ make
+$ sudo make install
+```
