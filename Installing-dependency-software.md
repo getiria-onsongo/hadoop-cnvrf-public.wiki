@@ -3,16 +3,20 @@
 These instructions are for installing dependency software on a Linux machine. 
 
 ### Installation
+&nbsp;1. Install development linux development packages needed to install other software. 
+```bash
+$ sudo yum groupinstall "Development Tools" -y
+$ sudo yum install ncurses-devel zlib-devel bzip2-devel readline-devel -y
 
-&nbsp;1. [R : version 3.0.0](https://cran.r-project.org/src/base/R-3/R-3.0.0.tar.gz).
+```
+
+
+&nbsp;2. [R : version 3.0.0](https://cran.r-project.org/src/base/R-3/R-3.0.0.tar.gz).
 ```bash
 # Install R version 3.0.0 
-
 $ wget https://cran.r-project.org/src/base/R-3/R-3.0.0.tar.gz
 $ tar xvzf R-3.0.0.tar.gz 
 $ cd R-3.0.0
-$ sudo yum groupinstall "Development Tools"
-$ sudo yum install ncurses-devel zlib-devel readline-devel
 $ make
 $ sudo make install
 ```
@@ -22,13 +26,13 @@ $ sudo make install
 # file so not the complete path to R_libs. This could be something 
 # like /home/user_name/R_libs
 ```
-&nbsp;&nbsp;&nbsp;1.1. [diptest: version 0.75-6](https://cran.r-project.org/src/contrib/Archive/diptest/diptest_0.75-6.tar.gz)
+&nbsp;&nbsp;&nbsp;2.1. [diptest: version 0.75-6](https://cran.r-project.org/src/contrib/Archive/diptest/diptest_0.75-6.tar.gz)
 ```bash
 # Install R package diptest in directory named R_libs
 $ wget https://cran.r-project.org/src/contrib/Archive/diptest/diptest_0.75-6.tar.gz
 $ R CMD INSTALL -l /R_libs diptest_0.75-6.tar.gz
 ```
-&nbsp;&nbsp;&nbsp;1.2.[randomForest: version 4.6-12](https://cran.r-project.org/src/contrib/Archive/randomForest/randomForest_4.6-12.tar.gz)
+&nbsp;&nbsp;&nbsp;2.2.[randomForest: version 4.6-12](https://cran.r-project.org/src/contrib/Archive/randomForest/randomForest_4.6-12.tar.gz)
 ```bash
 # Install R package randomForest in directory named R_libs
 $ wget https://cran.r-project.org/src/contrib/Archive/randomForest/randomForest_4.6-12.tar.gz
@@ -36,10 +40,9 @@ $ R CMD INSTALL -l /R_libs randomForest_4.6-12.tar.gz
 ```
 
 
-&nbsp;2. [bwa : version 0.7.12](https://sourceforge.net/projects/bio-bwa/files/bwa-0.7.12.tar.bz2).
+&nbsp;3. [bwa : version 0.7.12](https://sourceforge.net/projects/bio-bwa/files/bwa-0.7.12.tar.bz2).
 ```bash
 # Install bwa version 0.7.12 
-
 $ wget https://sourceforge.net/projects/bio-bwa/files/bwa-0.7.12.tar.bz2
 $ tar -xvjf bwa-0.7.12.tar.bz2
 $ cd bwa-0.7.12
@@ -47,10 +50,9 @@ $ make
 $ sudo cp bwa /bin
 ```
 
-&nbsp;3. [samtools : version 1.9](https://sourceforge.net/projects/samtools/files/samtools/1.9/samtools-1.9.tar.bz2).
+&nbsp;4. [samtools : version 1.9](https://sourceforge.net/projects/samtools/files/samtools/1.9/samtools-1.9.tar.bz2).
 ```bash
 # Install samtools version 1.9 
-
 $ wget https://sourceforge.net/projects/samtools/files/samtools/1.9/samtools-1.9.tar.bz2
 $ tar -xvjf samtools-1.9.tar.bz2
 $ cd samtools-1.9
