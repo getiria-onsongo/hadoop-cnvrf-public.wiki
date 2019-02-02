@@ -20,6 +20,6 @@ $ sudo make install
 # Install package in directory named R_libs
 $ wget https://cran.r-project.org/src/contrib/Archive/diptest/diptest_0.75-6.tar.gz
 $ R CMD INSTALL -l /R_libs diptest_0.75-6.tar.gz
-# NOTE: Later you will need to specify the location of your R packages in a config file so not the complete path to R_libs. This could be something like /home/user_name/R_libs
+# NOTE: Later you will need to specify the location of your R packages in a config <br> file so not the complete path to R_libs. This could be something like /home/user_name/R_libs
 
 ```
