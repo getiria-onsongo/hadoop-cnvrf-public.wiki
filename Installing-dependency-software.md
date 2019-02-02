@@ -57,6 +57,7 @@ $ sudo cp bwa /bin
 $ wget https://sourceforge.net/projects/samtools/files/samtools/1.9/samtools-1.9.tar.bz2
 $ tar -xvjf samtools-1.9.tar.bz2
 $ cd samtools-1.9
+$ ./configure --disable-lzma
 $ make
 $ make install
 ```
