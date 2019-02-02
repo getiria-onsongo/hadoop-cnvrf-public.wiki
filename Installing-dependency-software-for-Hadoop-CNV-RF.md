@@ -8,7 +8,7 @@ Hadoop cluster running on Linux OS.
 ```bash
 $ sudo yum update
 $ sudo yum groupinstall "Development Tools" -y
-$ sudo yum install ncurses-devel zlib-devel bzip2-devel readline-devel -y
+$ sudo yum install ncurses-devel zlib-devel bzip2-devel readline-devel wget -y
 
 ```
 
