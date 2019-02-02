@@ -1,6 +1,8 @@
+Instructions for installing dependency software on Hadoop nodes. NOTE: These instructions
+are for hadoop nodes running on Linux OS. 
 ### Prerequisites
 
-These instructions are for installing dependency software on a Linux machine. 
+Hadoop cluster running on Linux OS. 
 
 ### Installation
 &nbsp;1. Install packages needed to install other software. 
@@ -62,5 +64,15 @@ $ cd samtools-1.9
 # re-run ./configure with --disable-lzma
 $ sudo ./configure --disable-lzma
 $ sudo make
+$ sudo make install
+```
+
+&nbsp;5. [bowtie2 : version 2.2.9](https://sourceforge.net/projects/bowtie-bio/files/bowtie2/2.2.9/bowtie2-2.2.9-source.zip).
+```bash
+# Install bowtie 2 version 2.2.9 
+$ wget https://sourceforge.net/projects/bowtie-bio/files/bowtie2/2.2.9/bowtie2-2.2.9-source.zip
+$ gunzip bowtie2-2.2.9-source.zip
+$ cd bowtie2-2.2.9
+$ make
 $ sudo make install
 ```
