@@ -34,7 +34,7 @@ $ R CMD INSTALL -l /R_libs diptest_0.75-6.tar.gz
 $ wget https://cran.r-project.org/src/contrib/Archive/randomForest/randomForest_4.6-12.tar.gz
 $ R CMD INSTALL -l /R_libs randomForest_4.6-12.tar.gz
 ```
-&nbsp;2. [### bwa : version 0.7.12](https://sourceforge.net/projects/bio-bwa/files/bwa-0.7.12.tar.bz2).
+&nbsp;2. [bwa : version 0.7.12](https://sourceforge.net/projects/bio-bwa/files/bwa-0.7.12.tar.bz2).
 ```bash
 # Install bwa version 0.7.12 
 
