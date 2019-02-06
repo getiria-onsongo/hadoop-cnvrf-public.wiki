@@ -13,5 +13,6 @@ To be able to launch a cluster, your IAM user (**hadoop-cnv-rf** in this user gu
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/iam_group.png|alt=EmrIamGroup]]
 
 #### Add IAM user to IAM group
-Click the "Users" tab in your IAM group. You should have an option to add users to this group. Add the IAM user your created e.g., **hadoop-cnv-rf**. After adding the user, you should see the listed as shown below. 
+Click the "Users" tab in your IAM group. You should have an option to add users to this group. Add the IAM user your created e.g., **hadoop-cnv-rf**. After adding the user, the user should be listed as shown below. 
+[[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/userInGroup.png|alt=UserInGroup]]
 
