@@ -10,7 +10,6 @@ It is recommended that you do not use your AWS root account for analysis (see [C
 #### IAM Group Permissions
 To be able to launch a cluster, your IAM user (**hadoop-cnv-rf** in this user guide) will need certain permissions. These permission are granted through group membership (**EMRusers** in this user guide). Attach the following permissions to your IAM group: AmazonEC2FullAccess, IAMFullAccess, AmazonS3FullAccess, AmazonElasticMapReduceFullAccess). Access to EC2 and elastic map reduce is needed to create a Hadoop cluster. IAM access is need to create security groups for your Hadoop nodes. S3 access is needed to store results. Ability to store results in S3 is useful if you plan on using Hadoop-CNV-RF in a transitory setting where the cluster is ephemeral and gets shutdown after analysis is complete. Once the cluster is shutdown, you will lose all your data in the cluster. S3 provides long term storage. The image below shows a group with these permissions. 
 
-![alt text][logo]
-
-[logo]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 2"
+![alt text][IamGroup]
+[IamGroup]: https://github.com/getiria-onsongo/hadoop-cnvrf-public/userguide/iam_group.png "IAM group permissions"
   
