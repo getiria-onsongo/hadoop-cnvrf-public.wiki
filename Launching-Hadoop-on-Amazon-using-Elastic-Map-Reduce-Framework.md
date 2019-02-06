@@ -1,4 +1,4 @@
-Instructions for launching Hadoop cluster on Amazon to for Hadoop-CNV-RF. 
+Instructions for launching Hadoop cluster on Amazon to for [Hadoop-CNV-RF](https://github.com/getiria-onsongo/hadoop-cnvrf-public). 
 
 ### Prerequisites
 You will need an AWS account. See [AWS](https://aws.amazon.com/premiumsupport/knowledge-center/create-and-activate-aws-account/) for details on setting up an account. 
