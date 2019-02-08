@@ -10,16 +10,13 @@ It is recommended that you do not use your AWS root account for analysis (see [C
 #### IAM Group Permissions
 
 To be able to launch a cluster, your IAM user (**hadoop-cnv-rf** in this user guide) will need certain permissions. These permission are granted through group membership (**EMRusers** in this user guide). Attach the following permissions to your IAM group: AmazonEC2FullAccess, IAMFullAccess, AmazonS3FullAccess, AmazonElasticMapReduceFullAccess). Access to EC2 and elastic map reduce is needed to create a Hadoop cluster. IAM access is need to create security groups for your Hadoop nodes. S3 access is needed to store results. Ability to store results in S3 is useful if you plan on using Hadoop-CNV-RF in a transitory setting where the cluster is ephemeral and gets shutdown after analysis is complete. Once the cluster is shutdown, you will lose all your data in the cluster. S3 provides long term storage. The image below shows a group with these permissions added. 
-[[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/iam_group.png|width=10]]
+[[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/iam_group.png|alt=IamGroup]]
 
 #### Add IAM user to IAM group
 Click the "Users" tab in your IAM group. You should have an option to add users to this group. Add the IAM user your created e.g., **hadoop-cnv-rf**. After adding the user, the user should be listed as shown below.
-
-<img src="https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/userInGroup.png" alt="user in group" height="10"> 
 
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/userInGroup.png|alt=UserInGroup]]
 
 #### Create a key pair
 - At the top navigation bar click on **Services** then **EC2** as shown below.  
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/ec2.png|alt=ec2Navigation]]
-
