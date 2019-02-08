@@ -27,3 +27,5 @@ Click the "Users" tab in your IAM group. You should have an option to add users 
 - Click on "Create Key Pair" as shown below. 
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/createKeyPair1.png|alt=CreateKeyPair]]
 
+- A key pair will be created and a file ending in **.pem** automatically downloaded to your machine. You will need to change permission on this .pem file to be able to use it. See [Error: Unprotected Private Key File](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html#troubleshoot-unprotected-key) for details. 
+
