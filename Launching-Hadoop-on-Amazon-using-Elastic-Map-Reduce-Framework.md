@@ -16,3 +16,8 @@ To be able to launch a cluster, your IAM user (**hadoop-cnv-rf** in this user gu
 Click the "Users" tab in your IAM group. You should have an option to add users to this group. Add the IAM user your created e.g., **hadoop-cnv-rf**. After adding the user, the user should be listed as shown below. 
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/userInGroup.png|alt=UserInGroup]]
 
+#### Create a key pair
+- At the top navigation bar click on **Services** then **EC2** as shown below.  
+[[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/ec2.png|alt=ec2Navigation]]
+
+Serv
