@@ -48,3 +48,7 @@ Click the "Users" tab in your IAM group. You should have an option to add users 
 - At the top left, click **Services** and then **EMR**.  
 
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/emr.png|alt=emr]]
+
+- Click **Create cluster**.  
+
+[[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/create.png|alt=create]]
