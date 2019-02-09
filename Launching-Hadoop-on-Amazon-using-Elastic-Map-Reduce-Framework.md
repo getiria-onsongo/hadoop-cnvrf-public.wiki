@@ -85,6 +85,19 @@ Click the "Users" tab in your IAM group. You should have an option to add users 
 
 - Wait until the cluster is up and running. Its status will change to **Waiting** (a). 
 
-- Click the SSH link (b). This will give you instructions on how to log into your cluster.    
+- Click the SSH link (b). This will give you instructions on how to log into your cluster. You will get a message asking you if you are sure you want to **..continue connecting..**. Type **yes** and ENTER.    
 
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/waiting.png|alt=waiting]]
+
+- If you get a connection timeout error similar to the one shown below, you will need to enable SSH connection in your master node security group.    
+
+[[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/error.png|alt=error]]
+
+- If you get the error above, see [Allow SSH Connections to the Cluster From Your Client](https://docs.aws.amazon.com/emr/latest/ManagementGuide/emr-gs-ssh.html) under the [EMR guide](https://docs.aws.amazon.com/emr/latest/ManagementGuide/emr-what-is-emr.html) for instructions on enabling SSH connection to your Hadoop cluster. 
+
+- Once you've successfully logged into your Hadoop cluster, you should see a message similar to the one below. 
+
+[[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/logged_in.png|alt=logged_in]]
+
+
+- You are now ready to test [Hadoop-CNV-RF](https://github.com/getiria-onsongo/hadoop-cnvrf-public). Go to the [main page](https://github.com/getiria-onsongo/hadoop-cnvrf-public) for instruction on testing [Hadoop-CNV-RF](https://github.com/getiria-onsongo/hadoop-cnvrf-public).  
