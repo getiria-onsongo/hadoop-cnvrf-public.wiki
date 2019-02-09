@@ -63,4 +63,4 @@ Click the "Users" tab in your IAM group. You should have an option to add users 
 
 - De-select all the software except Hadoop 2.8.3 (a) and click **Next** (b).   
 
-[[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/release.png|alt=release]]
+[[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/hadoop.png|alt=hadoop]]
