@@ -20,7 +20,7 @@ Click the "Users" tab in your IAM group. You should have an option to add users 
 #### Log into US West (Oregon) Region
 &nbsp;&nbsp;&nbsp;&nbsp; The AMI image we have created with dependency software installed is in the US West (Oregon) region. You will need to use resources in this region in order to access it. NOTE: You can always copy this AMI and move it to another region. 
 
-- Log out of AWS and log back in as the user use just created. 
+- Log out of AWS and log back in as the user you just created. 
 
 - At the top right, next to **Support** click the drop down menu and select **US West (Oregon)** as show below. 
 
