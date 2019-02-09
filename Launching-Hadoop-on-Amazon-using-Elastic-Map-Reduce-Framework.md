@@ -75,4 +75,6 @@ Click the "Users" tab in your IAM group. You should have an option to add users 
 
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/ami.png|alt=ami]]
 
-ami-8f057cf7
+- Click the drop down menu next to **EC2 key pair** and select the name of the key you generated (a) and then click **Create cluster** (b).   
+
+[[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/select_key.png|alt=SelectKey]]
