@@ -29,7 +29,12 @@ Click the "Users" tab in your IAM group. You should have an option to add users 
 #### Create a key pair
 - At the top navigation bar click on **Services** then **EC2** as shown below.  
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/ec2.png|alt=ec2Navigation]]
-- A navigation bar should appear on your left labeled **EC2 Dashboard**. Scroll down and click **Key Pairs** as shown below. You need a key pair to use for authentication in order to get into your Hadoop cluster.  
+
+- A navigation bar should appear on your left labeled **EC2 Dashboard**. 
+
+- Confirm you are in the US West (Oregon) region (**a**)
+
+- Scroll down and click **Key Pairs** as shown below (**b**). You need a key pair to use for authentication in order to move files and get into your Hadoop cluster.  
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/KeyPair.png|alt=KeyPair]]
 
 - Click on "Create Key Pair" as shown below. 
