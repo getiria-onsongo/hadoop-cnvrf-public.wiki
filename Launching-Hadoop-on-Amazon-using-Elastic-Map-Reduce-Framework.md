@@ -27,7 +27,6 @@ Click the "Users" tab in your IAM group. You should have an option to add users 
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/region.png|alt=region]]
 
 #### Create a key pair
-- Log out of AWS console and log back in with the new user you just created. 
 - At the top navigation bar click on **Services** then **EC2** as shown below.  
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/ec2.png|alt=ec2Navigation]]
 - A navigation bar should appear on your left labeled **EC2 Dashboard**. Scroll down and click **Key Pairs** as shown below. You need a key pair to use for authentication in order to get into your Hadoop cluster.  
