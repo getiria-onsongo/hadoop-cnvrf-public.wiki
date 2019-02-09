@@ -30,7 +30,7 @@ Click the "Users" tab in your IAM group. You should have an option to add users 
 - At the top navigation bar click on **Services** then **EC2** as shown below.  
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/ec2.png|alt=ec2Navigation]]
 
-- A navigation bar should appear on your left labeled **EC2 Dashboard**. 
+- A navigation bar should appear on your left labeled **EC2 Dashboard** (see image below). 
 
 - Confirm you are in the US West (Oregon) region (**a**)
 
