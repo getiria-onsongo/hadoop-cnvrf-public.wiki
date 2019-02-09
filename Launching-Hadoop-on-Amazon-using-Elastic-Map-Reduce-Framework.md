@@ -82,3 +82,9 @@ Click the "Users" tab in your IAM group. You should have an option to add users 
 - You should get a message informing you the cluster is starting.   
 
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/starting.png|alt=starting]]
+
+- Wait until the cluster is up and running. Its status will change to **Waiting** (a). 
+
+- Click the SSH link (b). This will give you instructions on how to log into your cluster.    
+
+[[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/waiting.png|alt=waiting]]
