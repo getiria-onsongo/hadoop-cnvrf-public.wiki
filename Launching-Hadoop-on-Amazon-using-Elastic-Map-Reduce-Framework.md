@@ -56,3 +56,11 @@ Click the "Users" tab in your IAM group. You should have an option to add users 
 - Click the **advanced options** button.  
 
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/advanced.png|alt=advanced]]
+
+- Click the drop down menu next to **Release** and select 5.13.0. We have tested Hadoop-CNV-RF on 5.13.0 release.   
+
+[[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/release.png|alt=release]]
+
+- De-select all the software except Hadoop 2.8.3 (a) and click **Next** (b).   
+
+[[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/release.png|alt=release]]
