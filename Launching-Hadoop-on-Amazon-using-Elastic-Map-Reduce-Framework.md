@@ -43,5 +43,8 @@ Click the "Users" tab in your IAM group. You should have an option to add users 
 - A key pair will be created and a file ending in **.pem** automatically downloaded to your machine. You will need to change permission on this .pem file to be able to use it. See [Error: Unprotected Private Key File](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html#troubleshoot-unprotected-key) for details. 
 
 ### Setting Security Groups.
-The easiest way to set up security groups for your Hadoop cluster to use it to launch a test Hadoop cluster 
-and have the EMR framework create these security groups for you.   
+&nbsp;&nbsp;&nbsp;&nbsp; The easiest way to set up security groups for your Hadoop cluster to use it to launch a test Hadoop cluster and have the EMR framework create these security groups for you.  
+
+- At the top left, click **Services** and the **EMR**.  
+
+[[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/emr.png|alt=emr]]
