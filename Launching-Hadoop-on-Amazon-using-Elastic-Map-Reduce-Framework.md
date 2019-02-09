@@ -71,7 +71,7 @@ Click the "Users" tab in your IAM group. You should have an option to add users 
 
 - Click the drop down menu next to **Custom AMI ID** and enter the following 
 
-&nbsp;&nbsp;&nbsp;&nbsp; AMI ID: *ami-8f057cf7* (a) and click **Next** (b).   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; AMI ID: *ami-8f057cf7* (a) and click **Next** (b).   
 
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/ami.png|alt=ami]]
 
