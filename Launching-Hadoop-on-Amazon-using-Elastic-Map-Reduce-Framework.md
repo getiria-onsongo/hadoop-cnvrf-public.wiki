@@ -17,6 +17,9 @@ Click the "Users" tab in your IAM group. You should have an option to add users 
 
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/userInGroup.png|alt=UserInGroup]]
 
+#### Log into US West (Oregon) Region
+- The AMI image we have created with dependency software installed is in the US West (Oregon) region. You
+
 #### Create a key pair
 - Log out of AWS console and log back in with the new user you just created. 
 - At the top navigation bar click on **Services** then **EC2** as shown below.  
