@@ -45,6 +45,6 @@ Click the "Users" tab in your IAM group. You should have an option to add users 
 ### Setting Security Groups.
 &nbsp;&nbsp;&nbsp;&nbsp; The easiest way to set up security groups for your Hadoop cluster to use it to launch a test Hadoop cluster and have the EMR framework create these security groups for you.  
 
-- At the top left, click **Services** and the **EMR**.  
+- At the top left, click **Services** and then **EMR**.  
 
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/emr.png|alt=emr]]
