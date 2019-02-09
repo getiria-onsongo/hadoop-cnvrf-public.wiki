@@ -52,3 +52,7 @@ Click the "Users" tab in your IAM group. You should have an option to add users 
 - Click **Create cluster**.  
 
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/create.png|alt=create]]
+
+- Click the **advanced options** button.  
+
+[[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/advanced.png|alt=advanced]]
