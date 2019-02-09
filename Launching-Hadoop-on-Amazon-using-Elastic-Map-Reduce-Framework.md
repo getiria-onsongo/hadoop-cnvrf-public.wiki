@@ -93,7 +93,7 @@ Click the "Users" tab in your IAM group. You should have an option to add users 
 
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/error.png|alt=error]]
 
-- If you get the error above, see [Allow SSH Connections to the Cluster From Your Client](https://docs.aws.amazon.com/emr/latest/ManagementGuide/emr-gs-ssh.html) under the [EMR guide](https://docs.aws.amazon.com/emr/latest/ManagementGuide/emr-what-is-emr.html) for instructions on enabling SSH connection to your Hadoop cluster. 
+- If you get the error above, see [Allow SSH Connections to the Cluster From Your Client](https://docs.aws.amazon.com/emr/latest/ManagementGuide/emr-gs-ssh.html) for instructions on enabling SSH connection to your Hadoop cluster. 
 
 - Once you've successfully logged into your Hadoop cluster, you should see a message similar to the one below. 
 
