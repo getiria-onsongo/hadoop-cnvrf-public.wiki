@@ -65,7 +65,7 @@ Click the "Users" tab in your IAM group. You should have an option to add users 
 
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/hadoop.png|alt=hadoop]]
 
-- When prompted to select image type, select **m5.xlarge** (a). Because this is a test instance, you can enter 0 for Core and Task instances. You should also increase EBS storage from the default to 200GiB. Click **Next**.  
+- When prompted to select image type, select **m5.xlarge**. Because this is a test instance, you can enter 0 for Core and Task instances. You should also increase EBS storage from the default to 200GiB (a). Click **Next** (b).  
 
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/imageType.png|alt=imageType]]
 
