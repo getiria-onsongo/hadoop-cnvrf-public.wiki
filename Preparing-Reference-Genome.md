@@ -56,7 +56,7 @@ Below is a screenshot of a successful download.
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/ftp_one.png|alt=GetGenome]]
 
 
-##### Index reference genome 
+### Index reference genome 
 * Uncompress the fasta files. 
 ```bash
 $ tar -zxvf chromFa.tar.gz
@@ -97,7 +97,7 @@ and 16GB of RAM.  Similar to Bowtie2 index, you only need to do this once.
 $ bwa index -a bwtsw hg19.fa 
 ```
 
-##### Archive index files for future usage
+### Archive index files for future usage
 To avoid having to create indices everytime you use the software, follow the steps below to 
 archive your indices. 
 
