@@ -91,21 +91,34 @@ we only need to do this **once**.
 $ bowtie2-build hg19.fa hg19
 ```
 
-* Create BWA index. This will also take a while. About 1 hr on a machine with 4 cores 
-and 16GB of RAM.  Similar to Bowtie2 index, you only need to do this once. 
+* Create BWA index. This will take about XX hr on a machine with 4 cores 
+and 16GB of RAM.  Similar to the other indices, you only need to do this once. 
 ```bash
 $ bwa index -a bwtsw hg19.fa 
+```
+
+* Create Samtools index. This should only take a few minutes. 
+```bash
+$ samtools faidx hg19.fa 
 ```
 
 ### Archive index files for future usage
 To avoid having to create indices everytime you use the software, follow the steps below to 
 archive your indices. 
 
+* Move one directory up. 
+```bash
+$ cd ..
+```
+
+<!--
 * Move one directory up and remove sequence file from index folder. 
 ```bash
 $ cd ..
 $ mv hg19_index/hg19.fa hg19.fa
 ```
+--> 
+
 * Compress folder containing indices
 
 ```bash
