@@ -131,9 +131,7 @@ If using a cloud instance, copy the compressed folder to your local machine. You
 $ exit
 ```
 
-* Save a copy of the compressed folder to your local machine. Notice the dot (.) at the end. The compressed folder will 
-be about 7GB in size. The transfer might take sometime depending on your internet connection. If you have a wired 
-connection, it is recommended you use it instead of wireless. 
+* Save a copy of the compressed folder to your local machine. Notice the dot (.) at the end. The compressed folder will be a little over about 8GB in size. The transfer might take sometime depending on your internet connection. If you have a wired connection, it is recommended you use it instead of wireless. 
 
 ```bash
 $ scp -i myPrivateKey.pem hadoop@xxx.us-west-2.compute.amazonaws.com:/mnt/hg19/hg19_index.tar.gz .
