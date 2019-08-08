@@ -79,7 +79,7 @@ $ mkdir hg19_index
 $ mv hg19.fa hg19_index
 ```
 
-* Switch directories into the one containing the single fasta file.   
+* Move to the directory containing the single fasta file.   
 ```bash
 $ cd hg19_index
 ```
@@ -103,7 +103,7 @@ $ samtools faidx hg19.fa
 ```
 
 ### Archive index files for future usage
-To avoid having to create indices everytime you use the software, follow the steps below to 
+To avoid having to create indices every time you use the software, follow the steps below to 
 archive your indices. 
 
 * Move one directory up. 
@@ -124,7 +124,7 @@ $ mv hg19_index/hg19.fa hg19.fa
 ```bash
 $ tar -zcvf hg19_index.tar.gz hg19_index
 ```
-If using a cloud instance, copy the compressed folder to your local machine. You can use sftp as shown below
+If using a cloud instance, copy the compressed folder to your local machine. You can use sftp as shown below.
 
 * Exit the SSH terminal connecting you to the cloud instance
 ```bash
