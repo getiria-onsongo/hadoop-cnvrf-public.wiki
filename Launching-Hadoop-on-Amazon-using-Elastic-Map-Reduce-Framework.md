@@ -43,7 +43,7 @@ Click the "Users" tab in your IAM group. You should have an option to add users 
 - A key pair will be created, and a file ending in **.pem** will automatically download to your machine. You will need to change permission on this .pem file to be able to use it. See [Error: Unprotected Private Key File](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html#troubleshoot-unprotected-key) for details. 
 
 ### Setting Security Groups.
-&nbsp;&nbsp;&nbsp;&nbsp; The easiest way to set up security groups for your Hadoop cluster to use it to launch a test Hadoop cluster and have the EMR framework create these security groups for you.  
+&nbsp;&nbsp;&nbsp;&nbsp; The easiest way to set up security groups for your Hadoop cluster is to launch a test Hadoop cluster and have the EMR framework create the security groups for you.  
 
 - At the top left, click **Services** and then **EMR**.  
 
@@ -53,29 +53,31 @@ Click the "Users" tab in your IAM group. You should have an option to add users 
 
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/create.png|alt=create]]
 
-- Click the **advanced options** button.  
+- Click **advanced options**.  
 
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/advanced.png|alt=advanced]]
 
-- Click the drop down menu next to **Release** and select 5.13.0. We have tested Hadoop-CNV-RF on 5.13.0 release.   
+- Click the drop down menu next to **Release** and select 5.13.0. We have tested Hadoop-CNV-RF on the 5.13.0 release.   
 
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/release.png|alt=release]]
 
-- De-select all the software except Hadoop 2.8.3 (a) and click **Next** (b).   
+- De-select all of the software except Hadoop 2.8.3 (a) and click **Next** (b).   
 
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/hadoop.png|alt=hadoop]]
 
-- When prompted to select image type, select **m5.xlarge**. Because this is a test instance, you can enter 0 for Core and Task instances. You should also increase EBS storage from the default to 200GiB (a). Click **Next** (b).  
+- Change the **Root Volume Size** from the default (**10GiB**) to 20GiB.
+
+- When prompted to select image type, select **m5.xlarge**. Because this is a test instance, you can enter 0 for Core and Task instances. Increase EBS storage from the default (**100GiB**) to 200GiB (a). Click **Next** (b).  
 
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/imageType.png|alt=imageType]]
 
-- Enter a name for your Hadoop cluster (a) and de-select **Logging** and **Termination protection** options (b).   
+- Enter a name for your Hadoop cluster (a) and de-select the **Logging** and **Termination protection** options (b).   
 
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/name.png|alt=name]]
 
 - Click the drop down menu next to **Custom AMI ID** and enter the following 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; AMI ID: *ami-8f057cf7* (a) and click **Next** (b).   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; AMI ID: *ami-0b61279c5441fa56c* (a) and click **Next** (b).   
 
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/ami.png|alt=ami]]
 
