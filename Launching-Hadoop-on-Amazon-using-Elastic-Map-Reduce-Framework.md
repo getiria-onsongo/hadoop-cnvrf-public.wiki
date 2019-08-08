@@ -26,21 +26,21 @@ Click the "Users" tab in your IAM group. You should have an option to add users 
 
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/region.png|alt=region]]
 
-#### Create a key pair
+#### Create a Key Pair
 - At the top navigation bar click on **Services** then **EC2** as shown below.  
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/ec2.png|alt=ec2Navigation]]
 
-- A navigation bar should appear on your left labeled **EC2 Dashboard** (see image below). 
+- A navigation bar should appear on the left side of the window labeled **EC2 Dashboard** (see image below). 
 
-- Confirm you are in the US West (Oregon) region (**a**)
+- Confirm you are in the US West (Oregon) region (**a**).
 
-- Scroll down and click **Key Pairs** as shown below (**b**). You need a key pair to use for authentication in order to move files and get into your Hadoop cluster.  
+- Scroll down and click **Key Pairs** as shown below (**b**). You need to use a key pair for authentication in order to move files and get into your Hadoop cluster.  
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/KeyPair.png|alt=KeyPair]]
 
 - Click on "Create Key Pair" as shown below. 
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/createKeyPair1.png|alt=CreateKeyPair]]
 
-- A key pair will be created and a file ending in **.pem** automatically downloaded to your machine. You will need to change permission on this .pem file to be able to use it. See [Error: Unprotected Private Key File](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html#troubleshoot-unprotected-key) for details. 
+- A key pair will be created, and a file ending in **.pem** will automatically download to your machine. You will need to change permission on this .pem file to be able to use it. See [Error: Unprotected Private Key File](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html#troubleshoot-unprotected-key) for details. 
 
 ### Setting Security Groups.
 &nbsp;&nbsp;&nbsp;&nbsp; The easiest way to set up security groups for your Hadoop cluster to use it to launch a test Hadoop cluster and have the EMR framework create these security groups for you.  
