@@ -37,7 +37,7 @@ your email address.
 ```bash
 $ ftp hgdownload.soe.ucsc.edu
 ```
-* Once you've successfully logged in, change directory to the one containing fasta files. 
+* Once you've successfully logged in, move to the directory containing the fasta files. 
 ```bash
 ftp> cd goldenPath/hg19/bigZips 
 ```
