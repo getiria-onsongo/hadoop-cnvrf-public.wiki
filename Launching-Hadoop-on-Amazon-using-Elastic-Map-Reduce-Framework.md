@@ -22,7 +22,7 @@ Click the "Users" tab in your IAM group. You should have an option to add users 
 
 - Log out of AWS and log back in as the user you just created. 
 
-- At the top right, next to **Support** click the drop down menu and select **US West (Oregon)** as show below. 
+- At the top right, next to **Support** click the drop down menu and select **US West (Oregon)** as shown below. 
 
 [[https://github.com/getiria-onsongo/hadoop-cnvrf-public/blob/master/userguide/region.png|alt=region]]
 
