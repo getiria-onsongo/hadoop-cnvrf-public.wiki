@@ -31,8 +31,8 @@ $ cd hg19
 Use the steps below to download hg19 fasta file from [UCSC](http://hgdownload.cse.ucsc.edu/downloads.html). These 
 instructions have been pulled from [this link]((http://hgdownload.cse.ucsc.edu/goldenPath/hg19/bigZips/)). 
 
-* FTP to hgdownload.soe.ucsc.edu. As of the creating of these instructions, the username is **anonymous** and the password if 
-your email address. Enter the command below. You will prompted to enter a username and password. 
+* FTP to hgdownload.soe.ucsc.edu. You will prompted to enter a username and password. The username is **anonymous** and the password is 
+your email address.
 
 ```bash
 $ ftp hgdownload.soe.ucsc.edu
