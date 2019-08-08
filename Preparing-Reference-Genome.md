@@ -1,8 +1,8 @@
 ### Download fasta files from UCSC. 
-A copy of the reference genome needs to be distributed to all cluster node. This pipeline uses BWA and Bowtie2 both of which require 
+A copy of the reference genome needs to be distributed to all cluster node. This pipeline uses BWA and Bowtie2, both of which require 
 the reference genome (fasta file) to be indexed. Below are instructions for indexing a reference genome using both BWA and 
-Bowtie2. We will download and index the hg19 reference genome for both BWA and Bowtie2. For convenience, both indices will be stored 
-in the same folder. NOTE. The same steps can be used to index a custom reference genome. 
+Bowtie2. For convenience, both indices will be stored 
+in the same folder. NOTE: The same steps can be used to index a custom reference genome. 
 
 Since we will be using BWA and Bowtie2 to create these indices, the easiest approach is to log into your master node. It should have BWA and 
 Bowtie2 installed. 
