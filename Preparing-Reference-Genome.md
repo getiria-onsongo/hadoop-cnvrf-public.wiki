@@ -47,7 +47,7 @@ ftp> cd goldenPath/hg19/bigZips
 ftp> mget chromFa.tar.gz chromFa.tar.gz  
 ```
 
-* Once the download is complete. Exit the ftp shell. 
+* Once the download is complete, exit the ftp shell. 
 ```bash
 ftp> exit
 ```
