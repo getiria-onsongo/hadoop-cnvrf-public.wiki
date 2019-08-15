@@ -85,7 +85,7 @@ $ cd hg19_index
 ```
 
 * Create Bowtie2 index.   **NOTE:** creating a Bowtie2 index for the whole human genome takes 
-a while. About 2 hours on a machine with with 4 cores and 16GB of RAM. **Fortunately**,
+a while. About 2 hours on a machine with 4 cores and 16GB of RAM. **Fortunately**,
 we only need to do this **once**. 
 ```bash
 $ bowtie2-build hg19.fa hg19
