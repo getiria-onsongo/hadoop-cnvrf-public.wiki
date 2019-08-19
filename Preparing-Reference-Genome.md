@@ -132,5 +132,5 @@ $ scp -i myPrivateKey.pem hadoop@xxx.us-west-2.compute.amazonaws.com:/mnt/hg19/h
 ```
 
 ```bash
-rsync -avz -e "ssh -i myPrivateKey.pem" hadoop@xxx.us-west-2.compute.amazonaws.com:/mnt/hg19/hg19_index.tar.gz .
+$ rsync -avz -e "ssh -i myPrivateKey.pem" hadoop@xxx.us-west-2.compute.amazonaws.com:/mnt/hg19/hg19_index.tar.gz .
 ```
