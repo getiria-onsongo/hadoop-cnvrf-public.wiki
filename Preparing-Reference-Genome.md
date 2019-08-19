@@ -91,8 +91,7 @@ we only need to do this **once**.
 $ bowtie2-build hg19.fa hg19
 ```
 
-* Create BWA index. This will take about XX hr on a machine with 4 cores 
-and 16GB of RAM.  Similar to the other indices, you only need to do this once. 
+* Create BWA index. This will also take a while.  Similar to the other indices, you only need to do this once. 
 ```bash
 $ bwa index -a bwtsw hg19.fa 
 ```
