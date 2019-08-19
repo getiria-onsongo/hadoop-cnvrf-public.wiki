@@ -124,15 +124,13 @@ $ mv hg19_index/hg19.fa hg19.fa
 ```bash
 $ tar -zcvf hg19_index.tar.gz hg19_index
 ```
-If using a cloud instance, copy the compressed folder to your local machine. You can use sftp as shown below.
 
-* Exit the SSH terminal connecting you to the cloud instance
-```bash
-$ exit
-```
-
-* Save a copy of the compressed folder to your local machine. Notice the dot (.) at the end. The compressed folder will be a little over 8GB in size. The transfer might take some time depending on your internet connection. If you have a wired connection, it is recommended you use it instead of wireless. 
+* Save a copy of the compressed folder to your local machine. Notice the dot (.) at the end. The compressed folder will be a little over 8GB in size. The transfer might take some time depending on your internet connection. If you have a wired connection, it is recommended you use it instead of wireless. You can either use scp or rsync (rsync is more secure).
 
 ```bash
 $ scp -i myPrivateKey.pem hadoop@xxx.us-west-2.compute.amazonaws.com:/mnt/hg19/hg19_index.tar.gz .
+```
+
+```bash
+rsync -avz -e "ssh -i myPrivateKey.pem" hadoop@xxx.us-west-2.compute.amazonaws.com:/mnt/hg19/hg19_index.tar.gz .
 ```
