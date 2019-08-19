@@ -134,3 +134,8 @@ $ scp -i myPrivateKey.pem hadoop@xxx.us-west-2.compute.amazonaws.com:/mnt/hg19/h
 ```bash
 $ rsync -avz -e "ssh -i myPrivateKey.pem" hadoop@xxx.us-west-2.compute.amazonaws.com:/mnt/hg19/hg19_index.tar.gz .
 ```
+
+* Use rsync to copy the compressed folder from your local machine to the instance.
+```bash
+$ rsync -avz -e "ssh -i myPrivateKey.pem" hg19_index.tar.gz hadoop@xxx.us-west-2.compute.amazonaws.com:/mnt/hadoop-cnvrf-public/hg19
+```
